@@ -8,27 +8,38 @@ topic-tags: introduction
 role: Admin, Developer
 level: Beginner, Intermediate
 exl-id: 35f59e02-e38e-473a-94c8-123e0a85ac8e
-TQID: https://experienceleague.adobe.com/XEYLeElx7-hqEHX4g-Zx8IjjfX9BlFeuLYPSRHbBtTA
+TQID: 'https://experienceleague.adobe.com/XEYLeElx7-hqEHX4g-Zx8IjjfX9BlFeuLYPSRHbBtTA'
 product_v2:
   - id: e8f6de9b-cf88-4405-8d10-15efa08c230e
+    internal-label: Experience Manager Forms
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
 feature_v2:
   - id: d49d6117-dd89-469c-a774-cc96b7eee433
+    internal-label: Administration
+  - id: e72c079d-d036-46d5-b43d-29b276a174c2
+    internal-label: Authoring and publishing content
+subfeature_v2:
+  - id: a26f372d-6d7c-452b-81df-594dd4365ae1
+    internal-label: Adaptive Forms
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 0be767cc3d09331ea7a61c114a11bb0354b5f4ad
+    internal-label: Administration
+source-git-commit: e40aeabffdc79dbf5d42a89b8e37c298e016cb90
 workflow-type: tm+mt
-source-wordcount: 871
+source-wordcount: '871'
 ht-degree: 2%
-
 ---
-
 # Problemi noti e limitazioni {#known-issues-limitations}
 
 Prima di iniziare a utilizzare il servizio di conversione automatica dei moduli di AEM Forms (AFCS), esamina i problemi noti e le limitazioni seguenti:
@@ -39,19 +50,19 @@ Prima di iniziare a utilizzare il servizio di conversione automatica dei moduli 
 * Alcuni oggetti modulo sono facilmente visibili all&#39;occhio umano ma sono [difficili da identificare per il servizio](styles-and-pattern-considerations-and-best-practices.md). Utilizza [Rivedi e correggi l&#39;editor](review-correct-ui-edited.md) per identificare e convertire tali oggetti modulo.
 * Editor di revisione e correzione:
 
-   * Nessuna azione di annullamento. Il pulsante Salva salva le modifiche in modo permanente.
-   * Non supporta pannelli ripetibili per moduli basati su XFA.
-   * Se modificate un elenco in una tabella utilizzando l&#39;editor Revisione e correzione, la larghezza della riga non viene regolata automaticamente e il testo potrebbe fuoriuscire sulla riga successiva della tabella.
-   * La funzionalità **[!UICONTROL Auto-detect multi-column layout from input forms]** non funziona con l&#39;editor di revisione e correzione e i frammenti di modulo.
-   * La firma scarabocchio creata con l’editor di revisione e correzione non viene caricata per i moduli adattivi pubblicati.
+  * Nessuna azione di annullamento. Il pulsante Salva salva le modifiche in modo permanente.
+  * Non supporta pannelli ripetibili per moduli basati su XFA.
+  * Se modificate un elenco in una tabella utilizzando l&#39;editor Revisione e correzione, la larghezza della riga non viene regolata automaticamente e il testo potrebbe fuoriuscire sulla riga successiva della tabella.
+  * La funzionalità **[!UICONTROL Auto-detect multi-column layout from input forms]** non funziona con l&#39;editor di revisione e correzione e i frammenti di modulo.
+  * La firma scarabocchio creata con l’editor di revisione e correzione non viene caricata per i moduli adattivi pubblicati.
 
 
 * Per moduli basati su XFA:
-   * L’estrazione di frammenti da un modulo basato su XFA non è supportata.
-   * Script XFA non supportati. Ad esempio, script per la generazione automatica di valori per un componente del menu a discesa.
-   * Il modello Meta non funziona per il gruppo di scelta
-   * L’opzione Gruppi di scelte con un singolo carattere non è identificata
-   * Quando il documento di origine è un XFA (.XDP) dinamico e [definisce il comportamento delle proprietà XFA in un modulo adattivo](https://helpx.adobe.com/it/experience-manager/6-5/forms/using/xfa-api-supported-in-adaptive-form.html#supportedxfaelementsandtheirmappinginadaptiveformsbr), la proprietà Presenza del documento di origine non viene rispettata. Ad esempio, un campo nel documento di origine è contrassegnato come nascosto e uno script rende visibile il campo, quindi il campo rimane visibile nel modulo adattivo di output.
+  * L’estrazione di frammenti da un modulo basato su XFA non è supportata.
+  * Script XFA non supportati. Ad esempio, script per la generazione automatica di valori per un componente del menu a discesa.
+  * Il modello Meta non funziona per il gruppo di scelta
+  * L’opzione Gruppi di scelte con un singolo carattere non è identificata
+  * Quando il documento di origine è un XFA (.XDP) dinamico e [definisce il comportamento delle proprietà XFA in un modulo adattivo](https://helpx.adobe.com/experience-manager/6-5/forms/using/xfa-api-supported-in-adaptive-form.html#supportedxfaelementsandtheirmappinginadaptiveformsbr), la proprietà Presenza del documento di origine non viene rispettata. Ad esempio, un campo nel documento di origine è contrassegnato come nascosto e uno script rende visibile il campo, quindi il campo rimane visibile nel modulo adattivo di output.
 
 * Quando utilizzi l&#39;opzione **Usa AcroForm di input come documento di record (DoR) per i moduli adattivi generati**, considera quanto segue:
 

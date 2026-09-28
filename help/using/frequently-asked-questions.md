@@ -8,28 +8,40 @@ topic-tags: introduction
 role: Admin, Developer
 level: Beginner, Intermediate
 exl-id: 3a29f8d4-8ea0-49eb-bfe0-0eab5f0c52c7
-TQID: https://experienceleague.adobe.com/yp0Kt5IApys-pqUHzqYJlzY9zhMg7z26v-bB0Fp9fjI
+TQID: 'https://experienceleague.adobe.com/yp0Kt5IApys-pqUHzqYJlzY9zhMg7z26v-bB0Fp9fjI'
 product_v2:
   - id: e8f6de9b-cf88-4405-8d10-15efa08c230e
+    internal-label: Experience Manager Forms
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
 feature_v2:
   - id: d49d6117-dd89-469c-a774-cc96b7eee433
+    internal-label: Administration
+  - id: e72c079d-d036-46d5-b43d-29b276a174c2
+    internal-label: Authoring and publishing content
+subfeature_v2:
+  - id: a26f372d-6d7c-452b-81df-594dd4365ae1
+    internal-label: Adaptive Forms
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+    internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 0be767cc3d09331ea7a61c114a11bb0354b5f4ad
+    internal-label: Administration
+source-git-commit: e40aeabffdc79dbf5d42a89b8e37c298e016cb90
 workflow-type: tm+mt
-source-wordcount: 1830
+source-wordcount: '1917'
 ht-degree: 4%
-
 ---
-
 # Domande frequenti{#frequently-asked-questions}
 
 1. **Quale versione di AEM Forms è supportata dal servizio di conversione automatica dei moduli (AFCS)?**
@@ -58,8 +70,8 @@ ht-degree: 4%
 1. **È possibile convertire un modulo di Microsoft Word in moduli adattivi?**
    <p>No, il servizio non converte un modulo di Microsoft Word in un modulo adattivo. È possibile salvare un modulo di Microsoft Word in un modulo di PDF e convertire il modulo di PDF in un modulo adattivo. Il processo completo è </p> <br>
 
-   1. Utilizzare Adobe Acrobat per [convertire il documento di Word in un PDF non interattivo](https://helpx.adobe.com/it/acrobat/how-to/create-pdf-files-word-excel-website.html).
-   1. Utilizza Adobe Acrobat per [convertire il PDF forms prodotto in PDF Form compilabile](https://helpx.adobe.com/it/acrobat/how-to/convert-word-excel-paper-pdf-forms.html).
+   1. Utilizzare Adobe Acrobat per [convertire il documento di Word in un PDF non interattivo](https://helpx.adobe.com/acrobat/how-to/create-pdf-files-word-excel-website.html).
+   1. Utilizza Adobe Acrobat per [convertire il PDF forms prodotto in PDF Form compilabile](https://helpx.adobe.com/acrobat/how-to/convert-word-excel-paper-pdf-forms.html).
    1. Utilizza Adobe Acrobat per aggiornare e correggere manualmente i campi del modulo.
    1. Salvare il modulo PDF. Ora è possibile utilizzare il modulo con il servizio di conversione per generare un modulo adattivo. È inoltre possibile utilizzare il modulo come modello di documento di record.
 
@@ -83,8 +95,8 @@ I motivi più comuni per cui la conversione non riesce sono:</p>
    * In Source PDF è disponibile un&#39;immagine del modulo anziché del modulo effettivo.
    * Il servizio non è configurato correttamente, l’URL del servizio non è stato fornito o l’URL del servizio fornito non è corretto. Controlla la [configurazione del servizio](configure-service.md#configure-the-cloud-service) in **[!UICONTROL AEM]** > **[!UICONTROL Tools]** > **[!UICONTROL Cloud Services]** > **[!UICONTROL Automated Forms Conversion configuration]**.
    * Configurazione IMS non configurata correttamente. Esegui un controllo di integrità sulla configurazione IMS per assicurarti che funzioni correttamente. Per verificare se la configurazione IMS è corretta o meno:
-      1. Vai a `http://[servername]:[port]/libs/cq/adobeims-configuration/content/configurations.html`
-      2. Seleziona la configurazione. Fare clic su **[!UICONTROL Check Health]** dall&#39;intestazione e fare clic su **[!UICONTROL Check]**. In caso di esito positivo, viene visualizzato il messaggio **[!UICONTROL Token retrieved successfully!]**. <br> <br>
+     1. Vai a `http://[servername]:[port]/libs/cq/adobeims-configuration/content/configurations.html`
+     2. Seleziona la configurazione. Fare clic su **[!UICONTROL Check Health]** dall&#39;intestazione e fare clic su **[!UICONTROL Check]**. In caso di esito positivo, viene visualizzato il messaggio **[!UICONTROL Token retrieved successfully!]**. <br> <br>
 
 1. **L&#39;utilizzo di tipi di carattere personalizzati influisce sulla conversione?**
    <p>Quando un modulo PDF non interattivo viene convertito in un modulo adattivo, per migliorare la qualità della conversione, i font vengono incorporati nel modulo PDF. Il supporto per l'incorporamento di tipi di carattere è limitato a PDF forms non interattivo. Per ottimizzare la conversione di AcroForm e PDF forms basati su XFA, vengono utilizzati font di fallback.</p> 
@@ -92,10 +104,10 @@ I motivi più comuni per cui la conversione non riesce sono:</p>
     <p> </p> <br>
 
 1. **Il servizio identifica e utilizza i font del PDF di origine nei moduli adattivi di output?**
-   <p>Lo stile e il layout di un modulo HTML dinamico sono generalmente diversi da quelli di un modulo PDF o cartaceo. Per supportare layout e stili coerenti nelle organizzazioni, i moduli adattivi utilizzano <a href="https://helpx.adobe.com/it/experience-manager/6-5/forms/using/themes.html">temi per assegnare uno stile a un modulo</a>. Il servizio di conversione utilizza i font e gli stili di font specificati nel tema applicato durante la conversione. È possibile modificare i font e gli stili dei font del tema per conferire un aspetto distinto ai componenti di un modulo adattivo.</p> <br>
+   <p>Lo stile e il layout di un modulo HTML dinamico sono generalmente diversi da quelli di un modulo PDF o cartaceo. Per supportare layout e stili coerenti nelle organizzazioni, i moduli adattivi utilizzano <a href="https://helpx.adobe.com/experience-manager/6-5/forms/using/themes.html">temi per assegnare uno stile a un modulo</a>. Il servizio di conversione utilizza i font e gli stili di font specificati nel tema applicato durante la conversione. È possibile modificare i font e gli stili dei font del tema per conferire un aspetto distinto ai componenti di un modulo adattivo.</p> <br>
 
 1. **Il servizio estrae automaticamente JavaScript dai moduli basati su XDP e lo applica ai moduli adattivi corrispondenti?**
-   <p>Il servizio non converte automaticamente gli script di moduli basati su XFA o Acro Forms nelle regole dei moduli adattivi corrispondenti. Gli autori dei moduli possono utilizzare l'<a href="https://helpx.adobe.com/it/experience-manager/6-5/forms/using/rule-editor.html">editor di regole</a> per aggiungere interattività a un modulo adattivo.</p> <br>
+   <p>Il servizio non converte automaticamente gli script di moduli basati su XFA o Acro Forms nelle regole dei moduli adattivi corrispondenti. Gli autori dei moduli possono utilizzare l'<a href="https://helpx.adobe.com/experience-manager/6-5/forms/using/rule-editor.html">editor di regole</a> per aggiungere interattività a un modulo adattivo.</p> <br>
 
 1. **Alcuni oggetti modulo non vengono convertiti correttamente in componenti modulo adattivi. Come risolvere il problema?**
    <p>Il servizio AFCS (Automated Forms Conversion Service) è stato addestrato su un ampio insieme di moduli. Tuttavia, le applicazioni basate su AI/ML sono limitate dai relativi dati e modelli di formazione. Potrebbero esistere più tipi di campo, layout, pattern e contesto distinguibili dalla percezione umana, ma difficili per il riconoscimento automatico. Il servizio potrebbe non identificare tali oggetti o riconoscerli in modo errato. È possibile utilizzare l'editor <a href="review-correct-ui-edited.md" target="_blank">Revisione e correzione</a> per apportare le modifiche necessarie nel layout del modulo di input basato su un semplice modulo cartaceo.</p> <br/>
@@ -115,9 +127,9 @@ Il servizio supporta solo moduli vuoti o non compilati. Non caricare moduli comp
 1. **Quanto tempo viene risparmiato dal servizio rispetto al processo manuale di pianificazione, creazione di risorse (temi, modelli), creazione e pubblicazione di un modulo adattivo?**
    <p>La quantità di tempo dipende dalle dimensioni e dalla complessità dei moduli di input e dal numero di richieste. Il servizio intende ridurre in modo significativo il time-to-value convertendo PDF forms in moduli adattivi a un ritmo molto più rapido rispetto al processo manuale di conversione dei moduli. </p> <br />
 
-1. **Come procedere in caso di errore relativo alle librerie RSA? Il messaggio di errore è simile al seguente:** <br/>
+1. **Come procedere in caso di errore relativo alle librerie RSA? Il messaggio di errore è simile al messaggio indicato di seguito:** <br/>
    `*ERROR* [0:0:0:0:0:0:0:1 [1565757652491] POST /content/dam/formsanddocuments/demo004.affBatchProcessor.html HTTP/1.1] org.apache.sling.engine.impl.SlingRequestProcessorImpl service: Uncaught Throwable java.lang.NoClassDefFoundError: Could not initialize class com.rsa.cryptoj.o.dl at com.rsa.jsafe.JSAFE_SecureRandom.getInstance(Unknown Source) at com.adobe.internal.pdfm.util.Util.appendRandomNumberToPrefix(Util.java: 169) [com.adobe.aemfd.adobe-aemfd-assembler:6.0.34] at com.adobe.internal.pdfm.logging.JobLog.&amp;lt;init&amp;gt;(JobLog.java:126) [com.adobe.aemfd.adobe-aemfd-assembler:6.0.34]` <br>
-L&#39;errore sopra riportato si verifica quando la delega di avvio non è configurata per le librerie RSA/BouncyCastle. Per risolvere il problema, effettua le seguenti operazioni:
+   L&#39;errore sopra riportato si verifica quando la delega di avvio non è configurata per le librerie RSA/BouncyCastle. Per risolvere il problema, effettua le seguenti operazioni:
    <p> </p>
 
    1. Arresta l’istanza di AEM. Passare alla cartella `[AEM installation directory]\crx-quickstart\conf\`. Apri il file sling.properties per la modifica. Se utilizzi `[AEM installation directory]\crx-quickstart\bin\start.bat` per avviare un&#39;istanza di AEM, modifica il file sling.properties che si trova in `[AEM_root]\crx-quickstart\`.
@@ -135,5 +147,5 @@ L&#39;errore sopra riportato si verifica quando la delega di avvio non è config
 1. **Come si crea un modulo PDF abilitato per Adobe Sign?**
    </p>Per creare un modulo PDF abilitato per Adobe Sign:</p>
 
-   Aggiungi [tag di testo Adobe Sign](https://helpx.adobe.com/it/sign/using/text-tag.html) ai nomi dei campi o utilizza l&#39;opzione [Converti in modulo Adobe Sign](https://helpx.adobe.com/it/sign/using/create-forms-with-acrobat.html).
+   Aggiungi [tag di testo Adobe Sign](https://helpx.adobe.com/sign/using/text-tag.html) ai nomi dei campi o utilizza l&#39;opzione [Converti in modulo Adobe Sign](https://helpx.adobe.com/sign/using/create-forms-with-acrobat.html).
 
