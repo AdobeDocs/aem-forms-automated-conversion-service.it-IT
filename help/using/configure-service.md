@@ -8,33 +8,50 @@ topic-tags: forms
 role: Admin, Developer, User
 level: Beginner, Intermediate
 exl-id: 8f21560f-157f-41cb-ba6f-12a4d6e18555
-TQID: https://experienceleague.adobe.com/xxFiHKgzZsDqk1rjtsBOEa-gaEi5S7iRY-Ela1T6eL8
+TQID: 'https://experienceleague.adobe.com/xxFiHKgzZsDqk1rjtsBOEa-gaEi5S7iRY-Ela1T6eL8'
 product_v2:
   - id: e8f6de9b-cf88-4405-8d10-15efa08c230e
+    internal-label: Experience Manager Forms
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
 feature_v2:
   - id: a01bfd36-4ab8-4bf8-9dc0-5b45b890552e
+    internal-label: APIs
   - id: a1df6763-63b5-45b4-8c8a-155a692a2b3e
+    internal-label: Integrations
   - id: ae478996-b206-4712-9b0c-dc78a2644453
+    internal-label: Integrations
   - id: d49d6117-dd89-469c-a774-cc96b7eee433
+    internal-label: Administration
   - id: f013e6ab-27b8-4645-b5a7-31ffa474d04f
+    internal-label: APIs
+  - id: e72c079d-d036-46d5-b43d-29b276a174c2
+    internal-label: Authoring and publishing content
+subfeature_v2:
+  - id: a26f372d-6d7c-452b-81df-594dd4365ae1
+    internal-label: Adaptive Forms
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
+    internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cb6b167400093c85e8929eb147e2a0be256772a6
+    internal-label: Administration
+source-git-commit: e40aeabffdc79dbf5d42a89b8e37c298e016cb90
 workflow-type: tm+mt
-source-wordcount: 2448
-ht-degree: 6%
-
+source-wordcount: '2660'
+ht-degree: 5%
 ---
-
 # Configurare il servizio di conversione automatica dei moduli (AFCS) {#about-this-help}
 
 Questo articolo descrive come un amministratore di AEM può configurare il servizio AFCS (Automated Forms Conversion Service) per automatizzare la conversione del proprio PDF forms in Forms adattivo. Questo articolo è destinato agli amministratori IT e AEM della tua organizzazione. Le informazioni fornite presuppongono che chiunque legga questo articolo abbia familiarità con le seguenti tecnologie:
@@ -84,9 +101,9 @@ Il servizio di conversione automatica dei moduli (AFCS) viene eseguito sull’is
 
 * Se AEM 6.5 o AEM 6.5 LTS non sono operativi, scaricalo dalle seguenti posizioni. Dopo aver scaricato AEM, per istruzioni su come configurare un&#39;istanza di AEM Author, vedi [distribuzione e manutenzione](https://helpx.adobe.com/it/experience-manager/6-5/sites/deploying/using/deploy.html#defaultlocalinstall).:
 
-   * Se sei già un cliente di AEM, scarica AEM 6.5 o AEM 6.5 LTS dal [sito Web Adobe Licensing](http://licensing.adobe.com).
+  * Se sei già un cliente di AEM, scarica AEM 6.5 o AEM 6.5 LTS dal [sito Web Adobe Licensing](http://licensing.adobe.com).
 
-   * Se sei un partner Adobe, utilizza il [Programma di formazione per i partner Adobe](https://adobe.allegiancetech.com/cgi-bin/qwebcorporate.dll?idx=82357Q) per richiedere AEM 6.5 o AEM 6.5 LTS.
+  * Se sei un partner Adobe, utilizza il [Programma di formazione per i partner Adobe](https://adobe.allegiancetech.com/cgi-bin/qwebcorporate.dll?idx=82357Q) per richiedere AEM 6.5 o AEM 6.5 LTS.
 
 * Se utilizzi AEM Forms as a Cloud Service, consulta onboarding per [AEM Forms as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-forms-cloud-service/forms/setup-environment/setup-forms-cloud-service.html?lang=it#setup-environment) e [configurare un ambiente di sviluppo locale](https://experienceleague.adobe.com/docs/experience-manager-forms-cloud-service/forms/setup-environment/setup-local-development-environment.html?lang=it#setup-environment).
 
@@ -209,7 +226,7 @@ Per configurare l’API del servizio di conversione automatica dei moduli su Ado
 
    ![Crea nuovo progetto API](/help/using/assets/create-new-api-project.png)
 
-1. Fare clic su **[!UICONTROL Add API]**. Viene visualizzata una schermata con l’elenco di tutte le API abilitate per l’account.
+1. Fai clic su **[!UICONTROL Add API]**. Viene visualizzata una schermata con l’elenco di tutte le API abilitate per l’account.
    ![Aggiungi API](/help/using/assets/add-api.png)
 
 1. Selezionare **[!UICONTROL Automated Forms Conversion service]** e fare clic su **[!UICONTROL Next]**. Viene visualizzata una schermata per configurare l’API.
@@ -252,10 +269,10 @@ Accedi all’istanza di authoring per creare le configurazioni Adobe IMS. Utiliz
    * **Titolo**: specifica un titolo.
    * **Server autorizzazioni**: [https://ims-na1.adobelogin.com](https://ims-na1.adobelogin.com)
    * Recupera quanto segue dalla sezione [Configurare le API del servizio in Adobe Developer Console](#1-configure-the-service-apis-on-adobe-developer-console):
-      * **ID client**: copia e incolla **Chiave API(ID client)**.
-      * **Segreto client**: copia e incolla **Segreto client**.
-      * **Ambito**: copia e incolla **Ambiti**.
-      * **ID organizzazione**: copia e incolla **ID organizzazione**.
+     * **ID client**: copia e incolla **Chiave API(ID client)**.
+     * **Segreto client**: copia e incolla **Segreto client**.
+     * **Ambito**: copia e incolla **Ambiti**.
+     * **ID organizzazione**: copia e incolla **ID organizzazione**.
 
      ![Crea configurazione IMS Adobe](/help/using/assets/save-ims-configuration.png)
 

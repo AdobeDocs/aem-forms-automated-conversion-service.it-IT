@@ -7,23 +7,33 @@ role: Admin, Developer
 topic-tags: forms
 feature: Adaptive Forms
 exl-id: 415e05b5-5a90-490c-bf7c-d3365ce95e24
-TQID: https://experienceleague.adobe.com/t3Ng0VnihUMkisnaGzTBaw2QIR93l-fSHApCaOvz0r0
+TQID: 'https://experienceleague.adobe.com/t3Ng0VnihUMkisnaGzTBaw2QIR93l-fSHApCaOvz0r0'
 product_v2:
   - id: e8f6de9b-cf88-4405-8d10-15efa08c230e
+    internal-label: Experience Manager Forms
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
+    internal-label: Experience Manager
+feature_v2:
+  - id: e72c079d-d036-46d5-b43d-29b276a174c2
+    internal-label: Authoring and publishing content
+subfeature_v2:
+  - id: a26f372d-6d7c-452b-81df-594dd4365ae1
+    internal-label: Adaptive Forms
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
-source-git-commit: 0be767cc3d09331ea7a61c114a11bb0354b5f4ad
+    internal-label: Beginner
+source-git-commit: e40aeabffdc79dbf5d42a89b8e37c298e016cb90
 workflow-type: tm+mt
-source-wordcount: 1790
+source-wordcount: '1937'
 ht-degree: 8%
-
 ---
-
 # Conversione di PDF forms in moduli adattivi {#convert-print-forms-to-adaptive-forms}
 
 Il servizio AFCS (Automated Forms Conversion Service) di AEM Forms, basato su Adobe Sensei, converte automaticamente il PDF forms in moduli adattivi facili da usare e reattivi<!--foundation and [core components](https://experienceleague.adobe.com/it/docs/experience-manager-core-components/using/adaptive-forms/introduction)-->. Che si utilizzi PDF forms non interattivo, Acro Forms o PDF forms basato su XFA, il servizio AFCS (Automated Forms Conversion Service) può facilmente convertire questi moduli in moduli adattivi. Per informazioni sulle funzionalità, sul flusso di lavoro di conversione e sulle informazioni di onboarding, consulta il servizio [Automated Forms Conversion](introduction.md).
@@ -33,8 +43,8 @@ Il servizio AFCS (Automated Forms Conversion Service) di AEM Forms, basato su Ad
 * [**Configura il servizio di conversione**](configure-service.md)
 
 * **Modelli e temi per moduli convertiti:**
-   * **AEM Forms as a Cloud Service:** sono disponibili modelli e temi predefiniti, che è possibile utilizzare per la conversione o per la preparazione di modelli personalizzati.
-   * **AEM 6.5 e AEM 6.5 LTS:** Preparare [modelli](https://helpx.adobe.com/it/experience-manager/6-5/forms/using/template-editor.html) e [temi](https://helpx.adobe.com/it/experience-manager/6-5/forms/using/themes.html) da applicare ai moduli convertiti. Se desideri utilizzare modelli e temi basati su Componenti core modulo adattivo, devi [abilitare i componenti core modulo adattivo](https://experienceleague.adobe.com/docs/experience-manager-65/forms/adaptive-forms-core-components/enable-adaptive-forms-core-components.html?lang=it) (vedi [Configurare il servizio](configure-service.md#referencepackage)). L’utilizzo di un modello consente di applicare un branding coerente; AFCS non estrae intestazione e piè di pagina dai PDF di origine, ma li specifica nel modello di modulo adattivo. L’utilizzo di un tema applica uno stile coerente tra i moduli. Quando si crea una cartella per i modelli, selezionare l&#39;opzione **[!UICONTROL Browse configurations]** per tutti.
+  * **AEM Forms as a Cloud Service:** sono disponibili modelli e temi predefiniti, che è possibile utilizzare per la conversione o per la preparazione di modelli personalizzati.
+  * **AEM 6.5 e AEM 6.5 LTS:** Preparare [modelli](https://helpx.adobe.com/it/experience-manager/6-5/forms/using/template-editor.html) e [temi](https://helpx.adobe.com/it/experience-manager/6-5/forms/using/themes.html) da applicare ai moduli convertiti. Se desideri utilizzare modelli e temi basati su Componenti core modulo adattivo, devi [abilitare i componenti core modulo adattivo](https://experienceleague.adobe.com/docs/experience-manager-65/forms/adaptive-forms-core-components/enable-adaptive-forms-core-components.html?lang=it) (vedi [Configurare il servizio](configure-service.md#referencepackage)). L’utilizzo di un modello consente di applicare un branding coerente; AFCS non estrae intestazione e piè di pagina dai PDF di origine, ma li specifica nel modello di modulo adattivo. L’utilizzo di un tema applica uno stile coerente tra i moduli. Quando si crea una cartella per i modelli, selezionare l&#39;opzione **[!UICONTROL Browse configurations]** per tutti.
 
 * **(facoltativo)** [**Converti il PDF forms di origine nel modulo Adobe Sign**](frequently-asked-questions.md)
 
@@ -80,8 +90,8 @@ Dopo aver caricato i moduli e configurato il servizio, effettua le seguenti oper
    * **[!UICONTROL Select a cloud configuration]**. Quando selezioni una configurazione, sono già specificati il modello e il tema predefiniti. Se necessario, puoi specificare un modello o un tema diverso.
    * Specifica una posizione in cui salvare i moduli adattivi generati e lo schema corrispondente. È possibile utilizzare percorsi predefiniti o specificare percorsi personalizzati.
    * Utilizza l&#39;opzione **Genera moduli adattivi senza associazioni del modello dati** per selezionare se desideri generare un modulo adattivo con o senza associazioni al modello dati.
-Se non selezioni questa opzione, il servizio di conversione associa automaticamente i moduli adattivi a uno schema JSON e crea un’associazione dati tra i campi disponibili nel modulo adattivo e lo schema JSON. Nel campo **[!UICONTROL Save generated data model schema at]** viene visualizzata la posizione predefinita per il salvataggio dello schema JSON generato. Puoi anche personalizzare la posizione per salvare lo schema generato.
-Se selezioni questa opzione, il servizio di conversione genera un modulo adattivo senza associazioni del modello di dati. Dopo una conversione riuscita, puoi associare un modulo adattivo a un modello dati modulo, a uno schema XML o a uno schema JSON. Per ulteriori informazioni, consulta [Creazione di un modulo adattivo](https://helpx.adobe.com/it/experience-manager/6-5/forms/using/creating-adaptive-form.html).
+     Se non selezioni questa opzione, il servizio di conversione associa automaticamente i moduli adattivi a uno schema JSON e crea un’associazione dati tra i campi disponibili nel modulo adattivo e lo schema JSON. Nel campo **[!UICONTROL Save generated data model schema at]** viene visualizzata la posizione predefinita per il salvataggio dello schema JSON generato. Puoi anche personalizzare la posizione per salvare lo schema generato.
+     Se selezioni questa opzione, il servizio di conversione genera un modulo adattivo senza associazioni del modello di dati. Dopo una conversione riuscita, puoi associare un modulo adattivo a un modello dati modulo, a uno schema XML o a uno schema JSON. Per ulteriori informazioni, consulta [Creazione di un modulo adattivo](https://helpx.adobe.com/it/experience-manager/6-5/forms/using/creating-adaptive-form.html).
 
    <!--
 
